@@ -1024,6 +1024,15 @@
           "enabled": true
         }
       ]
+    },
+    {
+      "id": "1796222728381",
+      "title": "缘的导航站",
+      "icon": "FolderOpen",
+      "description": "",
+      "enabled": true,
+      "items": [],
+      "subCategories": []
     }
   ]
 }
