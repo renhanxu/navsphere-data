@@ -1041,14 +1041,6 @@
                                 "subCategories":  [
 
                                                   ]
-                            },
-                            {
-                                "id":  "9999",
-                                "title":  "E2E测试分类",
-                                "icon":  "FlaskConical",
-                                "items":  [
-
-                                          ]
                             }
                         ]
 }
