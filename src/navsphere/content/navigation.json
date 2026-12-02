@@ -24,6 +24,15 @@
           "icon": "https://www.google.com/s2/favicons?sz=128&domain=y",
           "useDefaultIcon": false,
           "enabled": true
+        },
+        {
+          "id": "1796227869082",
+          "title": "缘的网盘解析站",
+          "href": "https://cloud.yuan2006.homes",
+          "description": "访问 www.pan.yuan2006.homes",
+          "icon": "https://www.google.com/s2/favicons?sz=128&domain=www.pan.yuan2006.homes",
+          "useDefaultIcon": false,
+          "enabled": true
         }
       ],
       "subCategories": []
