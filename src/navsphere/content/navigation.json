@@ -24,6 +24,15 @@
           "icon": "https://www.google.com/s2/favicons?sz=128&domain=y",
           "useDefaultIcon": false,
           "enabled": true
+        },
+        {
+          "id": "1796227963963",
+          "title": "YM 网盘解析 · 只要直链",
+          "href": "https://cloud.yuan2006.homes",
+          "description": "自建网盘分享解析：用你自己账号的凭证调用各盘接口，只产直链不中转流量，配合 1DM+/ADM 等下载器使用。",
+          "icon": "https://www.google.com/s2/favicons?sz=128&domain=cloud.yuan2006.homes",
+          "useDefaultIcon": false,
+          "enabled": true
         }
       ],
       "subCategories": []
