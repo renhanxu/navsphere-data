@@ -15,6 +15,15 @@
           "icon": "https://www.google.com/s2/favicons?sz=128&domain=wwww",
           "useDefaultIcon": false,
           "enabled": true
+        },
+        {
+          "id": "1796227726908",
+          "title": "缘的智链分享网盘",
+          "href": "https://yun139.yuan2006.homes",
+          "description": "访问 y",
+          "icon": "https://www.google.com/s2/favicons?sz=128&domain=y",
+          "useDefaultIcon": false,
+          "enabled": true
         }
       ],
       "subCategories": []
