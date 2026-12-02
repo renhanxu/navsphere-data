@@ -24,6 +24,15 @@
           "icon": "https://www.google.com/s2/favicons?sz=128&domain=cloud.yuan2006.homes",
           "useDefaultIcon": false,
           "enabled": true
+        },
+        {
+          "id": "1796228057154",
+          "title": "登录 · 云盘直链",
+          "href": "https://yun139.yuan2006.homes",
+          "description": "",
+          "icon": "https://www.google.com/s2/favicons?sz=128&domain=yun139.yuan2006.homes",
+          "useDefaultIcon": false,
+          "enabled": true
         }
       ],
       "subCategories": []
