@@ -544,6 +544,15 @@
           "href": "https://metaso.cn/",
           "icon": "https://icon.horse/icon/metaso.cn",
           "enabled": true
+        },
+        {
+          "id": "1796280660653",
+          "title": "天翼星辰Agent",
+          "href": "https://agent.teleai.com.cn/teleagent",
+          "description": "访问 agent.teleai.com.cn",
+          "icon": "https://www.google.com/s2/favicons?sz=128&domain=agent.teleai.com.cn",
+          "useDefaultIcon": false,
+          "enabled": true
         }
       ]
     },
