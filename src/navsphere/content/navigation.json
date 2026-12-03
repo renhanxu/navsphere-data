@@ -33,6 +33,15 @@
           "icon": "https://www.google.com/s2/favicons?sz=128&domain=yun139.yuan2006.homes",
           "useDefaultIcon": false,
           "enabled": true
+        },
+        {
+          "id": "1796282449523",
+          "title": "快捷分享",
+          "href": "https://link.yuan2006.homes/keen-canvas-lcsvia",
+          "description": "访问 link",
+          "icon": "https://www.google.com/s2/favicons?sz=128&domain=link",
+          "useDefaultIcon": false,
+          "enabled": true
         }
       ],
       "subCategories": []
