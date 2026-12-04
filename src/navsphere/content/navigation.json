@@ -1066,6 +1066,15 @@
           "href": "https://dash.cloudflare.com/eead0457effbe8b76281b8ad63ef4d9c/home",
           "icon": "https://icon.horse/icon/dash.cloudflare.com",
           "enabled": true
+        },
+        {
+          "id": "1796402637682",
+          "title": "Modelscope",
+          "href": "https://www.modelscope.cn/my/mynotebook",
+          "description": "访问 www.modelscope.cn",
+          "icon": "/assets/favicon_1796402646311.png",
+          "useDefaultIcon": false,
+          "enabled": true
         }
       ]
     },
